@@ -6,12 +6,6 @@
 
 # research: Find other weather site/apps/channels etc. ***not** listed by Colin. 
 ### [Weather Bug](http://weather.weatherbug.com/weatherbug-apps.html)
-* Pros
-* * One
-* * Two
-* * Three
 
-* Cons
-* * One
-* * Two
-* * Three
+
+
