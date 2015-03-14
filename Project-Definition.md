@@ -6,6 +6,6 @@
 
 ## research: Find other weather site/apps/channels etc. ***not** listed by Colin. 
 ### [Weather Bug](http://weather.weatherbug.com/weatherbug-apps.html)
-
-
+### [Authentic Weather](http://www.authenticweather.com)
+### [Thermo](http://appcrawlr.com/ios/thermo)
 
